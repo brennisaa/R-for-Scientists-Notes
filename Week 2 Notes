@@ -1,0 +1,14 @@
+```{r if else}
+#if (test condition) {do this if test condtiion is TRUE} else {do this if test condition is FALSE}
+s
+
+#99% of the tiem you don't ened to use print, but if something is inside of a control structure then you do need to press print. 
+x <- 4
+y <- 4.2
+z <- 3.67
+
+if ((y%%1)==0){print("integer")} else {print("not an integer")}
+#or
+if ((x-as.integer(x))==0){print("integer")} else {print("not an integer")}
+#or
+if ((round(z))==z){print("integer")} else {print("not an integer")}
