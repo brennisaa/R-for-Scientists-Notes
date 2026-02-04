@@ -1,8 +1,10 @@
-```{r if else}
-#if (test condition) {do this if test condtiion is TRUE} else {do this if test condition is FALSE}
-s
+Week 2 In Class Notes – Control Structures and User-Defined Functions 
 
-#99% of the tiem you don't ened to use print, but if something is inside of a control structure then you do need to press print. 
+1. If else conditions
+- if (test condition) {do this if test condtiion is TRUE} else {do this if test condition is FALSE}
+- 99% of the tiem you don't ened to use print, but if something is inside of a control structure then you do need to press print. 
+
+```{r if else}
 x <- 4
 y <- 4.2
 z <- 3.67
@@ -12,3 +14,17 @@ if ((y%%1)==0){print("integer")} else {print("not an integer")}
 if ((x-as.integer(x))==0){print("integer")} else {print("not an integer")}
 #or
 if ((round(z))==z){print("integer")} else {print("not an integer")}
+```
+
+2. For Loops
+- lets you loop over a vector of values
+- The "iterator" variable takes on the value of each value in the vector in turn.
+
+```{r for loop}
+#for(i in vector){do this with i}
+for(i in 1:10){print(i)}
+letters
+name <- c("i","s","a","b","e","l","l","a")
+for(i in name){print(which(letters==i))}
+```
+
